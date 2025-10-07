@@ -1,0 +1,164 @@
+<!DOCTYPE Ahtml>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario de Clases - Ingeniería en Robótica FISEI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        .schedule-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px 5px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        /* Estilos para las celdas de clase */
+        .clase {
+            background-color: #e6f7ff;
+            font-weight: bold;
+            color: #0056b3;
+            cursor: pointer;
+        }
+        .clase:hover {
+            background-color: #cce9ff;
+        }
+        /* Media query para hacer la tabla más legible en móviles */
+        @media screen and (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            thead tr {
+                position: absolute;
+                top: -9999px;
+                left: -9999px;
+            }
+            tr {
+                border: 2px solid #ccc;
+                margin-bottom: 10px;
+            }
+            td {
+                border: none;
+                border-bottom: 1px solid #eee;
+                position: relative;
+                padding-left: 50%;
+                text-align: right;
+            }
+            td:before {
+                position: absolute;
+                top: 6px;
+                left: 6px;
+                width: 45%;
+                padding-right: 10px;
+                white-space: nowrap;
+                text-align: left;
+                font-weight: bold;
+                color: #555;
+            }
+            /* Etiquetas de día y hora en vista móvil */
+            td:nth-of-type(1):before { content: "Hora"; }
+            td:nth-of-type(2):before { content: "Lunes"; }
+            td:nth-of-type(3):before { content: "Martes"; }
+            td:nth-of-type(4):before { content: "Miércoles"; }
+            td:nth-of-type(5):before { content: "Jueves"; }
+            td:nth-of-type(6):before { content: "Viernes"; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="schedule-container">
+    <h1>Horario de Clases - Ing. en Automatización y Robótica (Nivel X)</h1>
+    <p style="text-align: center; color: #555;">Período Académico: [Indicar Período]</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>07:00 - 09:00</td>
+                <td class="clase">Matemáticas Avanzadas<br><small>Aula A301 | Docente X</small></td>
+                <td class="clase">Física II<br><small>Lab. B205 | Docente Y</small></td>
+                <td></td>
+                <td class="clase">Programación de Robots<br><small>Aula A302 | Docente Z</small></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>09:00 - 11:00</td>
+                <td></td>
+                <td class="clase">Control de Procesos<br><small>Aula A301 | Docente X</small></td>
+                <td class="clase">Electrónica Industrial<br><small>Lab. B101 | Docente W</small></td>
+                <td class="clase">Cálculo Vectorial<br><small>Aula A205 | Docente V</small></td>
+                <td class="clase">Programación de Robots<br><small>Aula A302 | Docente Z</small></td>
+            </tr>
+            <tr>
+                <td>11:00 - 13:00</td>
+                <td class="clase">Electrónica Industrial<br><small>Aula A105 | Docente W</small></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td class="clase">Física II<br><small>Aula A205 | Docente Y</small></td>
+            </tr>
+            <tr>
+                <td colspan="6" style="background-color: #f0ad4e; color: white; font-weight: bold;">ALMUERZO / BREAK</td>
+            </tr>
+            <tr>
+                <td>14:00 - 16:00</td>
+                <td class="clase">Mecánica de Robots (Lab)<br><small>Lab. Robótica | Docente T</small></td>
+                <td class="clase">Inglés Técnico<br><small>Aula C101 | Docente S</small></td>
+                <td class="clase">Control de Procesos (Lab)<br><small>Lab. C001 | Docente R</small></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>16:00 - 18:00</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td class="clase">Sistemas Digitales<br><small>Aula C205 | Docente P</small></td>
+                <td class="clase">Mecánica de Robots<br><small>Aula B301 | Docente T</small></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
